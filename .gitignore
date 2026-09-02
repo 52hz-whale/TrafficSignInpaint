@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Downloaded / fine-tuned weights (see scripts/download_weights.sh)
+weights/*.safetensors
+weights/*.bin
+weights/*.pt
+weights/full_v2/
+
+# HuggingFace cache created on first run
+hf_cache/
+
+# Inference and evaluation artefacts
+outputs/
+*.log
+
+# Keep the sample set itself, but not stray results dropped inside it
+samples/**/metrics.json
