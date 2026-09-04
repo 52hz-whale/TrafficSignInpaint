@@ -50,6 +50,8 @@ V100-32GB (20 UniPC steps).
 
 ## Quick start
 
+model files:   [www.modelscope.cn/models/whalewhale/TrafficSignInpaint](https://www.modelscope.cn/models/whalewhale/TrafficSignInpaint)
+
 Needs one CUDA GPU with ≥10 GB. Three commands from a fresh clone:
 
 ```bash

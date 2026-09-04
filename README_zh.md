@@ -45,6 +45,8 @@ FLUX.1 Fill [dev]（12B）的 OCR 完全匹配率为 44.2%，且推理耗时为�
 
 ## 快速开始
 
+model files:   [www.modelscope.cn/models/whalewhale/TrafficSignInpaint](https://www.modelscope.cn/models/whalewhale/TrafficSignInpaint)
+
 需要一张 ≥10GB 显存的 CUDA GPU。从全新 clone 出发三条命令：
 
 ```bash
